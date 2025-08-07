@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeNest - Build, Test, and Create</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <span class="logo-text">CodeNest-Pro</span>
+            </div>
+            <nav class="nav">
+                <div class="search-container">
+                    <input type="text" placeholder="Search projects..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+                <div class="nav-buttons">
+                </div>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav">
+                    <button class="sidebar-btn active" id="startCodingBtn">
+                        <i class="fas fa-rocket"></i>
+                        <span class="sidebar-btn-text">Start Coding</span>
+                    </button>
+                </nav>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="content">
+                <div class="hero">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="title-icon">
+                                <i class="fas fa-terminal"></i>
+                            </span>
+                            The best place to build, test, and discover code.
+                        </h1>
+                        <p class="hero-description">
+                            CodeNest-Pro is a <strong>powerful development environment</strong> for front-end and back-end developers. 
+                            Build and deploy websites, showcase your work, create test cases to learn and debug, 
+                            and find inspiration with<strong>interactive input handling</strong>.
+                        </p>
+                        <div class="hero-features">
+                            <div class="feature-tag">
+                                <i class="fas fa-keyboard"></i>
+                                Interactive Input
+                            </div>
+                            <div class="feature-tag">
+                                <i class="fas fa-play"></i>
+                                Live Execution
+                            </div>
+                        </div>
+                        <button class="btn btn-cta" id="signUpBtn2">
+                            <i class="fas fa-rocket"></i>
+                            Start Coding for Free
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Code Preview -->
+                <div class="code-preview">
+                    <div class="editor-tabs">
+                        <div class="tab active" data-lang="python">
+                            <i class="fab fa-python"></i>
+                            <span class="tab-text">Python</span>
+                        </div>
+                        <div class="tab" data-lang="javascript">
+                            <i class="fab fa-js-square"></i>
+                            <span class="tab-text">JavaScript</span>
+                        </div>
+                        <div class="tab" data-lang="html">
+                            <i class="fab fa-html5"></i>
+                            <span class="tab-text">HTML</span>
+                        </div>
+                    </div>
+                    <div class="code-content" id="codeContent">
+                        <div class="code-line">
+                            <span class="line-number">1</span>
+                            <span class="code-text">
+                                <span class="comment"># Interactive Python Code</span>
+                            </span>
+                        </div>
+                        <div class="code-line">
+                            <span class="line-number">2</span>
+                            <span class="code-text">
+                                <span class="variable">name</span> = <span class="function">input</span>(<span class="string">"Enter your name: "</span>)
+                            </span>
+                        </div>
+                        <div class="code-line">
+                            <span class="line-number">3</span>
+                            <span class="code-text">
+                                <span class="function">print</span>(<span class="string">f"Hello, {name}!"</span>)
+                            </span>
+                        </div>
+                    </div>
+                    <div class="code-output">
+                        <div class="output-line">
+                            <span class="output-prompt">></span>
+                            <span class="output-text">Enter your name: <span class="user-input-demo">Utkarsh</span></span>
+                        </div>
+                        <div class="output-line">
+                            <span class="output-text">Hello, Utkarsh!</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    <script src="{{ url_for('static', filename='js/landing.js') }}"></script>
+</body>
+</html>
